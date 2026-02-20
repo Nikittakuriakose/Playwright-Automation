@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","15684","@Web Website complete navigation ZARA COAT 3","","2026-02-15","passed","2026-02-15","","placeOrder.spec.js","",""
+"","24477","@Web PopUps validation","","2026-02-15","passed","2026-02-15","","iframe.spec.js","",""
+"","7545","@Web Locators","","2026-02-15","passed","2026-02-15","","locators.spec.js","",""
+"","16094","@Web Screenshots and visual comparison","","2026-02-15","passed","2026-02-15","","screenshot.spec.js","",""
+"","29234","@Web verify title","","2026-02-15","passed","2026-02-15","","example.spec.js","",""
+"","5576","@Web visual test","","2026-02-15","failed","2026-02-15","","screenshot.spec.js","",""

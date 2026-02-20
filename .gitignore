@@ -1,0 +1,47 @@
+
+
+# ===============================
+# Node.js
+# ===============================
+node_modules/
+*.log
+
+# ===============================
+# Playwright
+# ===============================
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+**/screenshots/
+**/videos/
+**/trace/
+**/trace.zip
+
+# ===============================
+# Cucumber / Test Reports
+# ===============================
+reports/
+cucumber-report/
+cucumber-reports/
+*.json
+
+# ===============================
+# Environment Files
+# ===============================
+.env
+.env.*
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.iml
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
